@@ -1,4 +1,4 @@
-# nnw-themes — session notes
+# Maintenance
 
 README.md describes the four themes and how to install them. This file is the
 build contract.

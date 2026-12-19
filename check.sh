@@ -41,8 +41,8 @@ check() {
 	rm -f "$tmp/$dir/template7.3.html"
 
 	echo "== $theme"
-	# The warnings about missing template-repository stubs (AGENTS.md, the
-	# GitHub workflows) don't apply to this repo, so drop them, along with
+	# The warnings about missing template-repository stubs and
+	# GitHub workflows don't apply to this repo, so drop them, along with
 	# the tool's own gallery path, which is in the temp copy. Only the
 	# tool's exit status counts; grep's depends on what was left to print.
 	set +e

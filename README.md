@@ -123,3 +123,5 @@ themes here depend on them:
 - NetNewsWire's `core.css` makes footnote markers `inline-block`, so a marker
   can wrap onto a line by itself. The template script puts each marker and the
   end of its word in a no-wrap span.
+
+See the [maintenance notes](MAINTENANCE.md) for template changes, reproducible archives, and install links.
